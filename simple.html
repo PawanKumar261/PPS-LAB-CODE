@@ -1,0 +1,39 @@
+<!DOCTYPE html>              <!-- Tells browser this is an HTML5 document -->
+<html lang="en">             <!-- Root element; lang helps screen readers -->
+<head>
+  <meta charset="UTF-8">    <!-- Allows all characters to display correctly -->
+  <title>Class Routine - CSE(AI)</title>         <!-- Text shown on browser tab -->
+  <link rel="stylesheet" href="simple.css">      <!-- Links to our separate CSS file -->
+</head>
+<body>
+
+  <h1>Class Routine — CSE(AI)</h1>   <!-- Main heading visible on the page -->
+
+  <table>                            <!-- Start of the timetable grid -->
+    <thead>                          <!-- Header section of the table -->
+      <tr>                           <!-- Single row containing all column titles -->
+        <th>Day</th>                 <!-- Column 1: Day name -->
+        <th>10–11</th>               <!-- Column 2: First period -->
+        <th>11–12</th>               <!-- Column 3: Second period -->
+        <th>12–1</th>                <!-- Column 4: Third period -->
+        <th class="break">1–2</th>   <!-- Column 5: Lunch break (styled orange) -->
+        <th>2–3</th>                 <!-- Column 6: After-break period -->
+        <th>3–4</th>                 <!-- Column 7: Fifth period -->
+        <th>4–5</th>                 <!-- Column 8: Last slot (usually labs) -->
+      </tr>
+    </thead>
+    <tbody>                          <!-- Body holds all the actual day rows -->
+
+      <!-- Each <tr> is one day row; class="lab" on last cell makes it green -->
+      <tr><td>Monday</td>    <td>CHEM</td>    <td>PP</td>      <td>MATHS</td>   <td class="break">BREAK</td> <td>LIB</td> <td>LIB</td> <td class="lab">PP(G-II) / IWD LAB(G-I)</td></tr>
+      <tr><td>Tuesday</td>   <td>PP</td>      <td>CHEM</td>    <td>MATHS</td>   <td class="break">BREAK</td> <td>LIB</td> <td>LIB</td> <td class="lab">PP(G-I) / IWD LAB(G-II)</td></tr>
+      <tr><td>Wednesday</td> <td>MATHS</td>   <td>CHEM</td>    <td>ENGLISH</td> <td class="break">BREAK</td> <td>LIB</td> <td>LIB</td> <td class="lab">CHEM(G-I) / ENG LAB(G-II)</td></tr>
+      <tr><td>Thursday</td>  <td>ENGLISH</td> <td>IWD</td>     <td>LIB</td>     <td class="break">BREAK</td> <td>LIB</td> <td>LIB</td> <td class="lab">CHEM(G-II) / ENG LAB(G-I)</td></tr>
+      <tr><td>Friday</td>    <td>ENGLISH</td> <td>MATHS</td>   <td>IWD</td>     <td class="break">BREAK</td> <td>LIB</td> <td>LIB</td> <td>LIBRARY / SPORTS</td></tr>
+      <tr><td>Saturday</td>  <td>IWD</td>     <td>ENGLISH</td> <td>LIB</td>     <td class="break">BREAK</td> <td>LIB</td> <td>LIB</td> <td>SPORTS / YOGA / NSS</td></tr>
+
+    </tbody>                         <!-- End of data rows -->
+  </table>                           <!-- End of timetable -->
+
+</body>                              <!-- End of visible page content -->
+</html>                              <!-- End of the document -->

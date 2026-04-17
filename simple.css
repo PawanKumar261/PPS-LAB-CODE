@@ -1,0 +1,43 @@
+/* simple.css — Styles for the Class Routine timetable */
+
+body {
+  font-family: Arial, sans-serif; /* Sets a clean, readable font for the whole page */
+  background: #f0f4ff;            /* Light blue-grey background so the page isn't plain white */
+}
+
+h1 {
+  text-align: center; /* Centers the heading horizontally on the page */
+  color: #2c3e70;     /* Dark navy color for the heading text */
+}
+
+table {
+  width: 90%;              /* Table takes up 90% of the page width */
+  margin: 20px auto;       /* Centers the table and adds space above it */
+  border-collapse: collapse; /* Merges cell borders so there's no double-line gap */
+}
+
+th {
+  background: #4a90d9; /* Blue background for all header cells */
+  color: white;        /* White text on the blue header so it's readable */
+  padding: 10px;       /* Adds space inside each header cell */
+}
+
+td {
+  padding: 10px;              /* Adds space inside every data cell */
+  text-align: center;         /* Centers the text horizontally inside each cell */
+  border: 1px solid #ccc;    /* Light grey border around every cell */
+}
+
+tr:nth-child(even) {
+  background: #dce8fb; /* Light blue tint on every 2nd row — makes rows easier to read */
+}
+
+.break {
+  background: #ffe0a0; /* Orange/yellow background to highlight the break column */
+  font-weight: bold;   /* Makes the break text bold so it stands out */
+}
+
+.lab {
+  background: #d4f5e9; /* Light green background for lab session cells */
+  color: #007a55;      /* Dark green text to match the green background */
+}
